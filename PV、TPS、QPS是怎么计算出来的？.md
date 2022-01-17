@@ -1,3 +1,14 @@
+PV=page view
+
+TPS=transactions per second
+
+QPS=queries per second
+
+RPS=requests per second
+
+RPS=并发数/平均响应时间
+
+
 pv 是指页面被浏览的次数，比如你打开一网页，那么这个网站的pv就算加了一次；
 
 tps是每秒内的事务数，比如执行了dml操作，那么相应的tps会增加；
