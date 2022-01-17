@@ -11,6 +11,7 @@ qps是指每秒内查询次数，比如执行了select操作，相应的qps会�
 
 
 例如：
+
 应用A，每个select查询需要1ms, 一个connection的话，一直不停的执行，1S内 可执行1000次，也就是1000qps
 
 应用B，每个select查询需要100ms, 一个connection的话，一直不停的执行，1S内 可执行10次，也就是10qps
